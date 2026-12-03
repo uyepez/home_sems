@@ -289,6 +289,21 @@
     padding-bottom: 50px;
 }
 
+/* Cintillo legal al final del índice de cada número de Bachiller */
+.cintillo-legal {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 15px;
+    text-align: left;
+}
+
+.cintillo-legal p {
+    font-size: 13px;
+    line-height: 1.45;
+    color: #000;
+    margin: 0 0 18px 0;
+}
+
 .img-bachiller-n {
     width: 60%;
     border-radius: 25px;
