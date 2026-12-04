@@ -1297,6 +1297,27 @@ main.page > .container > img { max-width: 100%; height: auto; }
     color: #ffffff;
 }
 
+/* Botón "Leer" (flipbook) deshabilitado: quitar el atributo disabled en el HTML para reactivarlo */
+.btn-leer-bachiller:disabled,
+.btn-leer-bachiller:disabled:hover {
+    background-color: #ffffff;
+    color: var(--bg-primary);
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.btn-leer-bachiller-gold:disabled,
+.btn-leer-bachiller-gold:disabled:hover {
+    color: var(--bg-separator);
+}
+
+/* Portada con enlace al flipbook deshabilitada: quitar la clase enlace-flipbook-deshabilitado,
+   aria-disabled y tabindex="-1" en el HTML para reactivarla */
+.enlace-flipbook-deshabilitado {
+    pointer-events: none;
+    cursor: default;
+}
+
 .btn-descargar-bachiller {
     margin-top: 12px;
     width: auto;
