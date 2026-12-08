@@ -10,6 +10,9 @@
         <link data-turbolinks-track="true"
             href="https://framework-gb.cdn.gob.mx/gm/accesibilidad/css/gobmx-accesibilidad.min.css" media="all"
             rel="stylesheet" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700;800&display=swap" rel="stylesheet" />
         <link rel="stylesheet" href="./css/styles.css" />
         <link rel="stylesheet" href="./css/lricano.css" />
         <link rel="stylesheet" href="./css/bachiRadio.css" />
@@ -55,217 +58,127 @@
         <main class="page">
             <div class="br-page">
 
-               <!-- ============ HERO / EPISODIO DESTACADO ============ -->
-<div class="container">
-    <section class="br-hero" aria-roledescription="carrusel" aria-label="Episodio destacado">
-        <img class="br-hero__bg" src="assets/bachiRadio/Frame_539.jpg" alt="" aria-hidden="true" />
+                <!-- ============ HERO: VOCES QUE INSPIRAN ============ -->
+                <section class="br-hero" aria-label="Episodio destacado">
+                    <img class="br-hero__img" src="assets/bachiRadio/BR_Hero_Voces.jpg"
+                        alt="Voces que inspiran. Historias, ideas y experiencias que fortalecen el talento y la diversidad del Bachillerato Nacional." />
+                    <button type="button" class="br-play br-hero__cta" data-tainacan-id="164492" aria-label="Escucha el episodio"></button>
+                </section>
 
-        <div class="br-hero__grid">
-            <div class="br-hero__content">
-                <span class="br-hero__badge">
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77 5.82 21l1.18-6.88-5-4.87 7.1-1.01z"/></svg>
-                    Episodio destacado
-                </span>
-                <h1 class="br-hero__title">Voces que <em>inspiran</em></h1>
-                <p class="br-hero__text">
-                    Historias, ideas y experiencias que fortalecen el talento y la diversidad
-                    del Bachillerato Nacional.
-                </p>
-                <div class="br-hero__actions">
-                    <a href="episodios.html" class="br-btn br-btn--wine">
-                        <span class="br-btn__ico">
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-                        </span>
-                        Escuchar episodio
-                    </a>
-                    <a href="episodios.html" class="br-btn br-btn--ghost">
-                        Conoce más
-                        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-                    </a>
-                </div>
-            </div>
-
-
-
-        </div>
-
-        <button type="button" class="br-navbtn br-hero__arrow br-hero__arrow--prev" aria-label="Anterior">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
-        </button>
-        <button type="button" class="br-navbtn br-hero__arrow br-hero__arrow--next" aria-label="Siguiente">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
-        </button>
-        <div class="br-dots br-hero__dots" aria-hidden="true">
-            <i class="is-active"></i><i></i><i></i><i></i>
-        </div>
-    </section>
-</div>
                 <!-- ============ ACCESOS DIRECTOS ============ -->
-                <section class="br-section">
-                    <div class="container">
-                        <div class="br-section__head">
-                            <h2 class="br-section__title">Accesos directos</h2>
-                        </div>
-                        <div class="br-quick">
-                            <a href="episodios.html" class="br-quick__card">
-                                <span class="br-quick__icon">
-                                    <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><rect x="2" y="14" width="5" height="7" rx="1.5"/><rect x="17" y="14" width="5" height="7" rx="1.5"/></svg>
-                                </span>
-                                <h3 class="br-quick__title">Episodios</h3>
-                                <p class="br-quick__desc">Escucha los podcast de los subsistemas.</p>
+                <section class="br-access">
+                    <h2 class="br-h2">Accesos directos</h2>
+                    <div class="br-access__stage">
+                        <img class="br-access__pulse" src="assets/bachiRadio/BR_Fondo_Pulso_01.png" alt="" aria-hidden="true" />
+                        <nav class="br-access__row" aria-label="Accesos directos">
+                            <a href="episodios.html" class="br-access__btn">
+                                <img src="assets/bachiRadio/BR_Botton_Episodios.png" alt="Episodios" />
                             </a>
-                            <a href="coberturas.html" class="br-quick__card">
-                                <span class="br-quick__icon">
-                                    <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                                </span>
-                                <h3 class="br-quick__title">Coberturas</h3>
-                                <p class="br-quick__desc">Escucha los podcast de los subsistemas.</p>
+                            <a href="coberturas.html" class="br-access__btn">
+                                <img src="assets/bachiRadio/BR_Botton_Coberturas.png" alt="Coberturas" />
                             </a>
-                            <a href="#voces" class="br-quick__card">
-    <span class="br-quick__icon">
-        <img src="assets/bachiRadio/Voces_icono.jpg" alt="" />
-    </span>
-    <h3 class="br-quick__title">Voces del Bachillerato</h3>
-    <p class="br-quick__desc">Escucha los podcast de los subsistemas.</p>
-</a>
-                            <a href="https://contacto.sep.gob.mx/" class="br-quick__card">
-                                <span class="br-quick__icon">
-                                    <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><polyline points="3 7 12 13 21 7"/></svg>
-                                </span>
-                                <h3 class="br-quick__title">Contacto</h3>
-                                <p class="br-quick__desc">Escucha los podcast de los subsistemas.</p>
+                            <a href="#voces" class="br-access__btn">
+                                <img src="assets/bachiRadio/BR_Botton_Voces Bachillerato.png" alt="Voces del Bachillerato" />
                             </a>
-                        </div>
+                            <a href="https://contacto.sep.gob.mx/" class="br-access__btn">
+                                <img src="assets/bachiRadio/BR_Botton_Contacto.png" alt="Contacto" />
+                            </a>
+                        </nav>
                     </div>
                 </section>
 
                 <!-- ============ ÚLTIMOS EPISODIOS ============ -->
-                <section class="br-section br-section--band">
-                    <div class="container">
-                        <div class="br-section__head">
-                            <h2 class="br-section__title">Últimos episodios</h2>
-                            <p class="br-section__subtitle">Escucha los episodios más recientes de Bachiradio.</p>
-                        </div>
-                        <div class="br-grid">
+                <section class="br-latest">
+                    <h2 class="br-h2">¡Últimos episodios!</h2>
+                    <div class="br-latest__grid">
 
-                            <article class="br-card">
-                                <div class="br-card__media">
-                                    <img src="assets/comunidad-estudiantil/01.png" alt="Episodio: Historias que nacen en el aula" />
-                                    <span class="br-tag">Pensamiento Matemático</span>
-                                    <button type="button" class="br-play" aria-label="Reproducir episodio" data-tainacan-id="164492">
-                                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-                                    </button>
+                        <article class="br-ecard br-ecard--latest">
+                            <div class="br-ecard__inner">
+                                <img class="br-ecard__img" src="assets/comunidad-estudiantil/01.png" alt="" />
+                                <img class="br-ecard__tag" src="assets/bachiRadio/BR_Etiqueta_Pensamiento Mat.png" alt="Pensamiento matemático" />
+                                <div class="br-ecard__body">
+                                    <h3 class="br-ecard__title">Historias que nacen en el aula</h3>
+                                    <p class="br-ecard__desc">Escucha los podcast de los subsistemas</p>
+                                    <p class="br-ecard__meta"><span>13 de julio 2026</span><span>40 min.</span></p>
                                 </div>
-                                <div class="br-card__body">
-                                    <h3 class="br-card__title">Historias que nacen en el aula</h3>
-                                    <p class="br-card__desc">Escucha los podcast de los subsistemas.</p>
-                                    <div class="br-card__meta">
-                                        <span><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>13 de julio 2026</span>
-                                        <span><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 16 14"/></svg>40 min</span>
-                                    </div>
-                                </div>
-                            </article>
+                                <button type="button" class="br-play br-ecard__hit" data-tainacan-id="164492" aria-label="Reproducir episodio: Historias que nacen en el aula"></button>
+                            </div>
+                        </article>
 
-                            <article class="br-card">
-                                <div class="br-card__media">
-                                    <img src="assets/comunidad-estudiantil/02.png" alt="Episodio: Historias que nacen en el aula" />
-                                    <span class="br-tag">Pensamiento Matemático</span>
-                                    <button type="button" class="br-play" aria-label="Reproducir episodio" data-tainacan-id="164492">
-                                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-                                    </button>
+                        <article class="br-ecard br-ecard--latest">
+                            <div class="br-ecard__inner">
+                                <img class="br-ecard__img" src="assets/comunidad-estudiantil/02.png" alt="" />
+                                <img class="br-ecard__tag" src="assets/bachiRadio/BR_Etiqueta_Pensamiento Mat.png" alt="Pensamiento matemático" />
+                                <div class="br-ecard__body">
+                                    <h3 class="br-ecard__title">Historias que nacen en el aula</h3>
+                                    <p class="br-ecard__desc">Escucha los podcast de los subsistemas</p>
+                                    <p class="br-ecard__meta"><span>13 de julio 2026</span><span>40 min.</span></p>
                                 </div>
-                                <div class="br-card__body">
-                                    <h3 class="br-card__title">Historias que nacen en el aula</h3>
-                                    <p class="br-card__desc">Escucha los podcast de los subsistemas.</p>
-                                    <div class="br-card__meta">
-                                        <span><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>13 de julio 2026</span>
-                                        <span><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 16 14"/></svg>15 min</span>
-                                    </div>
-                                </div>
-                            </article>
+                                <button type="button" class="br-play br-ecard__hit" data-tainacan-id="164492" aria-label="Reproducir episodio: Historias que nacen en el aula"></button>
+                            </div>
+                        </article>
 
-                            <article class="br-card">
-                                <div class="br-card__media">
-                                    <img src="assets/comunidad-estudiantil/03.png" alt="Episodio: Historias que nacen en el aula" />
-                                    <span class="br-tag">Pensamiento Matemático</span>
-                                    <button type="button" class="br-play" aria-label="Reproducir episodio" data-tainacan-id="164492">
-                                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-                                    </button>
+                        <article class="br-ecard br-ecard--latest">
+                            <div class="br-ecard__inner">
+                                <img class="br-ecard__img" src="assets/comunidad-estudiantil/03.png" alt="" />
+                                <img class="br-ecard__tag" src="assets/bachiRadio/BR_Etiqueta_Pensamiento Mat.png" alt="Pensamiento matemático" />
+                                <div class="br-ecard__body">
+                                    <h3 class="br-ecard__title">Historias que nacen en el aula</h3>
+                                    <p class="br-ecard__desc">Escucha los podcast de los subsistemas</p>
+                                    <p class="br-ecard__meta"><span>13 de julio 2026</span><span>40 min.</span></p>
                                 </div>
-                                <div class="br-card__body">
-                                    <h3 class="br-card__title">Historias que nacen en el aula</h3>
-                                    <p class="br-card__desc">Escucha los podcast de los subsistemas.<br />Cobertura</p>
-                                    <div class="br-card__meta">
-                                        <span><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>13 de julio 2026</span>
-                                        <span><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 16 14"/></svg>19 min</span>
-                                    </div>
-                                </div>
-                            </article>
+                                <button type="button" class="br-play br-ecard__hit" data-tainacan-id="164492" aria-label="Reproducir episodio: Historias que nacen en el aula"></button>
+                            </div>
+                        </article>
 
-                        </div>
                     </div>
                 </section>
 
-                <!-- ============ COBERTURAS DESTACADAS ============ -->
-                <section class="br-section" id="coberturas">
-                    <div class="container">
-                        <div class="br-section__head">
-                            <h2 class="br-section__title">Coberturas destacadas</h2>
-                            <p class="br-section__subtitle">Revive algunas de las coberturas más recientes de Bachiradio.</p>
+                <!-- ============ EPISODIOS DESTACADOS ============ -->
+                <section class="br-featured" id="destacados">
+                    <div class="br-featured__folder">
+                        <div class="br-featured__head">
+                            <h2 class="br-featured__title">Episodios destacados</h2>
+                            <p class="br-featured__text">Revive algunas de las coberturas más destacadas de Bachiradio</p>
                         </div>
-                        <div class="br-cov">
+                        <div class="br-featured__grid">
 
-                            <article class="br-cov__card">
-                                <img src="assets/comunidad-estudiantil/04.png" alt="Cobertura: El poder de los números en nuestra vida diaria" />
-                                <div class="br-cov__body">
-                                    <h3 class="br-cov__title">El poder de los números en nuestra vida diaria</h3>
-                                    <span class="br-cov__tag">Pensamiento Matemático</span>
-                                    <div class="br-cov__meta">
-                                        <span><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>23 de junio 2026</span>
-                                        <span><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.7-7-11a7 7 0 0 1 14 0c0 5.3-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>CDMX</span>
-                                        <span><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>32 episodios</span>
+                            <article class="br-ecard br-ecard--wine">
+                                <div class="br-ecard__inner">
+                                    <img class="br-ecard__img" src="assets/comunidad-estudiantil/04.png" alt="" />
+                                    <img class="br-ecard__tag" src="assets/bachiRadio/BR_Etiqueta_Pensamiento Mat.png" alt="Pensamiento matemático" />
+                                    <div class="br-ecard__body">
+                                        <h3 class="br-ecard__title">Historias que nacen en el aula</h3>
+                                        <p class="br-ecard__desc">Escucha los podcast de los subsistemas</p>
+                                        <p class="br-ecard__meta"><span>13 de julio 2026</span><span>40 min.</span></p>
                                     </div>
-                                    <div class="br-cov__foot">
-                                        <a href="elPoderDeLosNumeros.html" class="br-cov__link">Ver cobertura
-                                            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-                                        </a>
-                                    </div>
+                                    <button type="button" class="br-play br-ecard__hit" data-tainacan-id="164492" aria-label="Reproducir episodio: Historias que nacen en el aula"></button>
                                 </div>
                             </article>
 
-                            <article class="br-cov__card">
-                                <img src="assets/comunidad-estudiantil/05.png" alt="Cobertura: El poder de los números en nuestra vida diaria" />
-                                <div class="br-cov__body">
-                                    <h3 class="br-cov__title">El poder de los números en nuestra vida diaria</h3>
-                                    <span class="br-cov__tag">Pensamiento Matemático</span>
-                                    <div class="br-cov__meta">
-                                        <span><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>23 de junio 2026</span>
-                                        <span><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.7-7-11a7 7 0 0 1 14 0c0 5.3-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>CDMX</span>
-                                        <span><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>32 episodios</span>
+                            <article class="br-ecard br-ecard--wine">
+                                <div class="br-ecard__inner">
+                                    <img class="br-ecard__img" src="assets/comunidad-estudiantil/05.png" alt="" />
+                                    <img class="br-ecard__tag" src="assets/bachiRadio/BR_Etiqueta_Pensamiento Mat.png" alt="Pensamiento matemático" />
+                                    <div class="br-ecard__body">
+                                        <h3 class="br-ecard__title">Historias que nacen en el aula</h3>
+                                        <p class="br-ecard__desc">Escucha los podcast de los subsistemas</p>
+                                        <p class="br-ecard__meta"><span>13 de julio 2026</span><span>40 min.</span></p>
                                     </div>
-                                    <div class="br-cov__foot">
-                                        <a href="elPoderDeLosNumeros.html" class="br-cov__link">Ver cobertura
-                                            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-                                        </a>
-                                    </div>
+                                    <button type="button" class="br-play br-ecard__hit" data-tainacan-id="164492" aria-label="Reproducir episodio: Historias que nacen en el aula"></button>
                                 </div>
                             </article>
 
-                            <article class="br-cov__card">
-                                <img src="assets/comunidad-estudiantil/06.png" alt="Cobertura: El poder de los números en nuestra vida diaria" />
-                                <div class="br-cov__body">
-                                    <h3 class="br-cov__title">El poder de los números en nuestra vida diaria</h3>
-                                    <span class="br-cov__tag">Pensamiento Matemático</span>
-                                    <div class="br-cov__meta">
-                                        <span><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>23 de junio 2026</span>
-                                        <span><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.7-7-11a7 7 0 0 1 14 0c0 5.3-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>CDMX</span>
-                                        <span><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>32 episodios</span>
+                            <article class="br-ecard br-ecard--wine">
+                                <div class="br-ecard__inner">
+                                    <img class="br-ecard__img" src="assets/comunidad-estudiantil/06.png" alt="" />
+                                    <img class="br-ecard__tag" src="assets/bachiRadio/BR_Etiqueta_Pensamiento Mat.png" alt="Pensamiento matemático" />
+                                    <div class="br-ecard__body">
+                                        <h3 class="br-ecard__title">Historias que nacen en el aula</h3>
+                                        <p class="br-ecard__desc">Escucha los podcast de los subsistemas</p>
+                                        <p class="br-ecard__meta"><span>13 de julio 2026</span><span>40 min.</span></p>
                                     </div>
-                                    <div class="br-cov__foot">
-                                        <a href="elPoderDeLosNumeros.html" class="br-cov__link">Ver cobertura
-                                            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-                                        </a>
-                                    </div>
+                                    <button type="button" class="br-play br-ecard__hit" data-tainacan-id="164492" aria-label="Reproducir episodio: Historias que nacen en el aula"></button>
                                 </div>
                             </article>
 
@@ -274,73 +187,45 @@
                 </section>
 
                 <!-- ============ VOCES DEL BACHILLERATO NACIONAL ============ -->
-              <section class="br-section br-section--band" id="voces">
-    <div class="container">
-        <div class="br-section__head">
-            <h2 class="br-section__title">Voces del Bachillerato Nacional</h2>
-            <p class="br-section__subtitle">
-                Explora las experiencias en video, podcast y producción sonora de los subsistemas del Bachillerato Nacional.
-            </p>
-        </div>
+                <section class="br-voces" id="voces">
+                    <h2 class="br-voces__title">
+                        <img src="assets/bachiRadio/BR_TitularVoces_01.png" alt="Voces del Bachillerato Nacional" />
+                        <span class="br-voces__nacional" aria-hidden="true">Nacional</span>
+                    </h2>
+                    <div class="br-voces__stage">
+                        <img class="br-voces__pulse" src="assets/bachiRadio/BR_Fondo_Pulso_02.png" alt="" aria-hidden="true" />
+                        <button type="button" class="br-voces__nav br-voces__nav--prev" aria-label="Anterior">
+                            <svg viewBox="0 0 28 40" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="24 3 5 20 24 37"/></svg>
+                        </button>
+                        <div class="br-voces__track">
+                            <a href="#" class="br-voces__item"><img src="assets/bachiRadio/BR_Burbuja_CONALEP.png" alt="CONALEP" /></a>
+                            <a href="#" class="br-voces__item"><img src="assets/bachiRadio/BR_Burbuja_DGTAYCM.png" alt="DGETAyCM" /></a>
+                            <a href="#" class="br-voces__item"><img src="assets/bachiRadio/BR_Burbuja_COLBACH.png" alt="Colegio de Bachilleres" /></a>
+                            <a href="#" class="br-voces__item"><img src="assets/bachiRadio/BR_Burbuja_DEGETI.png" alt="DGETI" /></a>
+                            <a href="#" class="br-voces__item"><img src="assets/bachiRadio/BR_Burbuja_DGB.png" alt="DGB" /></a>
+                            <a href="#" class="br-voces__item"><img src="assets/bachiRadio/BR_Burbuja_BTED.png" alt="BTED" /></a>
+                        </div>
+                        <button type="button" class="br-voces__nav br-voces__nav--next" aria-label="Siguiente">
+                            <svg viewBox="0 0 28 40" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 3 23 20 4 37"/></svg>
+                        </button>
+                    </div>
+                </section>
 
-        <div class="br-voces">
-            <button type="button" class="br-navbtn br-voces__nav br-voces__nav--prev" aria-label="Anterior">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
-            </button>
-
-            <div class="br-voces__track">
-                <a href="#" class="br-voces__item">
-                    <span class="br-voces__circle">
-                        <img src="assets/bachiRadio/conalep.png" alt="CONALEP" />
-                        <span class="br-voces__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-                    </span>
-                </a>
-                <a href="#" class="br-voces__item">
-                    <span class="br-voces__circle">
-                        <img src="assets/bachiRadio/dgeti.png" alt="DGETI" />
-                        <span class="br-voces__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-                    </span>
-                </a>
-                <a href="#" class="br-voces__item">
-                    <span class="br-voces__circle">
-                        <img src="assets/bachiRadio/dgetaycm.png" alt="DGETAyCM" />
-                        <span class="br-voces__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-                    </span>
-                </a>
-                <a href="#" class="br-voces__item">
-                    <span class="br-voces__circle">
-                        <img src="assets/bachiRadio/colbach.png" alt="Colegio de Bachilleres" />
-                        <span class="br-voces__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-                    </span>
-                </a>
-            </div>
-
-            <button type="button" class="br-navbtn br-voces__nav br-voces__nav--next" aria-label="Siguiente">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
-            </button>
-        </div>
-
-        <div class="br-dots" aria-hidden="true"><i class="is-active"></i><i></i></div>
-    </div>
-</section>
-
-                <!-- ============ CTA ============ -->
-                <section class="br-section">
-                    <div class="container">
-                     <div class="br-cta">
-    <span class="br-cta__icon">
-        <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10v1a7 7 0 0 0 14 0v-1"/><line x1="12" y1="18" x2="12" y2="22"/><line x1="8" y1="22" x2="16" y2="22"/></svg>
-    </span>
-    <div class="br-cta__body">
-        <h2 class="br-cta__title">¿Tienes una historia que contar?</h2>
-        <p class="br-cta__text">
-            Queremos escuchar tu voz. Envíanos tus ideas, propuestas o historias
-            que merezcan ser contadas en Bachiradio.
-        </p>
-        <a href="https://contacto.sep.gob.mx/" class="br-cta__btn">Envíanos tu propuesta</a>
-    </div>
-    <img class="br-cta__media" src="assets/bachiRadio/Frame_539.jpg" alt="" aria-hidden="true" />
-</div>
+                <!-- ============ ¿TIENES UNA HISTORIA QUE CONTAR? ============ -->
+                <section class="br-story">
+                    <div class="br-story__stage">
+                        <img class="br-story__deco" src="assets/bachiRadio/BR_Detalle Inferior_completo.png" alt="" aria-hidden="true" />
+                        <div class="br-story__card">
+                            <img class="br-story__bg" src="assets/bachiRadio/BR_Contacto.png" alt="" aria-hidden="true" />
+                            <div class="br-story__text">
+                                <h2 class="br-story__title">¿Tienes una historia que contar?</h2>
+                                <p class="br-story__desc">
+                                    Queremos escuchar tu voz. Envíanos tus ideas, propuestas o
+                                    historias que merecen ser contadas en Bachiradio
+                                </p>
+                                <a href="https://contacto.sep.gob.mx/" class="br-story__link">Envíanos tu propuesta</a>
+                            </div>
+                        </div>
                     </div>
                 </section>
 
