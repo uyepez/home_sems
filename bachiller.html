@@ -177,10 +177,10 @@
                             <h4 class="modal-title" id="visorConvocatoriaTitulo">Convocatoria: Atenco y la Montaña</h4>
                         </div>
                         <div class="modal-body">
-                            <iframe title="Convocatoria Atenco y la Montaña (PDF)" data-src="/assets/bachiller/atenco/Convocatorias%20Atenco.pdf#view=FitH"></iframe>
+                            <iframe title="Convocatoria Atenco y la Montaña (PDF)" data-src="/assets/bachiller/atenco/Conv_Atenco_feb.pdf#view=FitH"></iframe>
                         </div>
                         <div class="modal-footer">
-                            <a class="btn botonB1" href="/assets/bachiller/atenco/Convocatorias%20Atenco.pdf" target="_blank" rel="noopener">
+                            <a class="btn botonB1" href="/assets/bachiller/atenco/Conv_Atenco_feb.pdf" target="_blank" rel="noopener">
                                 Abrir en otra ventana <span class="glyphicon glyphicon-new-window" style="margin-left: 6px;"></span>
                             </a>
                         </div>
@@ -457,7 +457,21 @@
                 </div>
             </div>
 
-                        
+            <!--COMUNICADO EMERGENTE AL ABRIR LA PÁGINA-->
+            <div class="modal fade" id="comunicadoEmergente" tabindex="-1" role="dialog" aria-label="Comunicado">
+                <div class="modal-dialog modal-lg" role="document">
+                    <div class="modal-content" style="position: relative;">
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">&times;</button>
+                        <div class="modal-body">
+                            <img src="/assets/carousel/WhatsApp%20Image%202026-12-08%20at%2016.03.24.jpeg" class="img-responsive center-block" alt="Comunicado de la Subsecretaría de Educación Media Superior" />
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-default" data-dismiss="modal">Cerrar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
         </main>
         <script src="https://framework-gb.cdn.gob.mx/gobmx.js"></script>
         <script src="https://framework-gb.cdn.gob.mx/gm/accesibilidad/js/gobmx-accesibilidad.min.js"></script>
@@ -469,11 +483,11 @@
                 var enlace = document.querySelector('.convocatoria-link');
                 var modal = document.getElementById('visorConvocatoria');
                 if (!enlace || !modal) return;
-                var iframe = modal.querySelector('iframe');
+                var iframe = modal.querySelector('iframe');
                 function cerrar() {
                     modal.classList.remove('in');
                     modal.style.display = 'none';
-                    document.body.classList.remove('modal-open');
+                    document.body.classList.remove('modal-open');
                     enlace.focus();
                 }
                 function abrir() {
@@ -497,6 +511,38 @@
                 document.addEventListener('keydown', function (e) {
                     if (e.key === 'Escape' && modal.classList.contains('in')) cerrar();
                 });
+            })();
+
+            // Comunicado emergente: se abre al cargar la página (sin depender de Bootstrap)
+            (function () {
+                var modal = document.getElementById('comunicadoEmergente');
+                if (!modal) return;
+                var fondo = null;
+                var previo = null;
+                function cerrar() {
+                    modal.classList.remove('in');
+                    modal.style.display = 'none';
+                    document.body.classList.remove('modal-open');
+                    if (fondo) { fondo.remove(); fondo = null; }
+                    if (previo && previo.focus) previo.focus();
+                }
+                function abrir() {
+                    previo = document.activeElement;
+                    fondo = document.createElement('div');
+                    fondo.className = 'modal-backdrop fade in';
+                    document.body.appendChild(fondo);
+                    document.body.classList.add('modal-open');
+                    modal.style.display = 'block';
+                    modal.classList.add('in');
+                    modal.querySelector('.close').focus();
+                }
+                modal.addEventListener('click', function (e) {
+                    if (e.target === modal || e.target.closest('[data-dismiss="modal"]')) cerrar();
+                });
+                document.addEventListener('keydown', function (e) {
+                    if (e.key === 'Escape' && modal.classList.contains('in')) cerrar();
+                });
+                abrir();
             })();
         </script>
     </body>

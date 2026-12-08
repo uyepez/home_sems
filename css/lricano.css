@@ -3464,6 +3464,14 @@ color: var(--text-secondary);
 .visor-pdf .modal-footer { text-align: center; }
 .visor-pdf .modal-footer .botonB1 { padding: 8px 22px; text-decoration: none; }
 
+/* Comunicado emergente de la home Bachiller (aislado de las reglas globales de .modal-*) */
+#comunicadoEmergente .modal-dialog { width: 92%; max-width: 760px; margin: 30px auto; }
+#comunicadoEmergente .modal-content { display: block; width: 100%; max-width: none; margin: 0; padding: 0; background-color: #ffffff; color: #333333; border-radius: 10px; overflow: hidden; }
+#comunicadoEmergente .modal-body { display: block; margin: 0; padding: 0; gap: 0; }
+#comunicadoEmergente .modal-body img { width: auto; max-width: 100%; max-height: calc(100vh - 160px); margin: 0 auto; }
+#comunicadoEmergente .close { position: absolute; top: 8px; right: 14px; z-index: 2; font-size: 32px; color: #691C32; opacity: 1; text-shadow: none; }
+#comunicadoEmergente .modal-footer { display: block; text-align: center; background-color: #f8f8f8; }
+
 /* Home Bachiller (mobile): la tarjeta "Número más reciente" usa el mismo ancho que el cintillo de la convocatoria */
 @media (max-width: 768px) {
     .hero-bachiller .card {
