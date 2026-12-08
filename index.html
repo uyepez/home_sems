@@ -525,8 +525,8 @@
               </a>
             </div>
 
-           <!-- <div class="col-md-3 col-xs-6 card-destacado">
-              <a href="#" class="open-modal a-card" data-img="assets/carousel/avisos/Convocatoria1.jpg, assets/carousel/avisos/Convocatoria2.jpg, assets/carousel/Comunicado_SEP_no_21.jpg">
+           <div class="col-md-3 col-xs-6 card-destacado">
+              <a href="#" class="open-modal a-card" data-img="assets/carousel/avisos/Convocatoria1.jpg, assets/carousel/avisos/Convocatoria2.jpg, assets/carousel/WhatsApp Image 2026-12-08 at 16.03.24.jpeg">
                 <div class="card-info">
                 <div class="img-box">
                    <img
@@ -545,7 +545,7 @@
                   </div>
               </div>
               </a>
-            </div>-->
+            
 
             <div class="col-md-3 col-xs-6 card-destacado">
               <a href="assets/carousel/202 acciones.pdf" target="_blank" class="a-card">
@@ -587,7 +587,7 @@
           <div class="row vertical-wrapper">
             <div class="col-xs-12 col-sm-6">
               <div class="video">
-              <iframe width="100%" height="300px" 
+              <iframe loading="lazy" width="100%" height="300px" 
                 style="border-radius: 20px;"
                 src="https://www.youtube.com/embed/xjoIdV5eLeQ?autoplay=1&mute=1&loop=1&playlist=xjoIdV5eLeQ"
                 title="YouTube video player" frameborder="0"
@@ -1100,7 +1100,7 @@
             <div class="col-xs-12 col-sm-6">
              <div class="video">
               <div class="video">
-              <iframe width="100%" height="300" 
+              <iframe loading="lazy" width="100%" height="300" 
                 style="border-radius: 20px;"
                 src="https://www.youtube.com/embed/G6Vdh4tO2Y0?autoplay=1&mute=1&loop=1&playlist=G6Vdh4tO2Y0" 
                 title="YouTube video player" frameborder="0" 
@@ -1426,7 +1426,7 @@
                 </div>
                 <div class="vertical-line-voz hidden-xs"></div>
                 <div class="col-md-4 col-sm-12 text-center mapa" style="border-radius: 12px">
-                  <iframe
+                  <iframe loading="lazy"
                     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3764.163192548651!2d-99.17133672574064!3d19.362085242930966!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1ff05f61fa817%3A0x15cc0fb3a7d3c490!2sSecretaria%20de%20Educaci%C3%B3n%20Publica!5e0!3m2!1ses!2smx!4v1754500185100!5m2!1ses!2smx"
                     width="100%"
                     height="230"
@@ -1501,7 +1501,7 @@
 
 
 
-<a href="JavaScript:void(0)" id="clicOnLoad" class="open-modal" data-img="assets/home_index/comunicado_sep.jpeg"></a>
+<a href="JavaScript:void(0)" id="clicOnLoad" class="open-modal" data-img="assets/carousel/WhatsApp Image 2026-12-08 at 16.03.24.jpeg"></a>
     
         
     </main>
@@ -1522,7 +1522,7 @@
         } else if (intentos > 0) {
           setTimeout(function () { iniciarCarruselPrincipal(intentos - 1); }, 200);
         }
-      })(50);
+      })(300);
     </script>
 
     <!-- Hero banners desde adminControl (lee data-sems-hero de #myCarousel) -->
@@ -1669,14 +1669,16 @@
         });
 
 
-        // Comunicado emergente al abrir la página (espera a que gobmx.js cargue Bootstrap)
-        /*(function abrirComunicado(intentos) {
+         //Comunicado emergente al abrir la página.
+         // gobmx.js carga Bootstrap hasta el evento "load" (que espera iframes como YouTube),
+         // por eso se espera hasta 60 s en lugar de rendirse a los 10 s.
+        (function abrirComunicado(intentos) {
           if (jQuery.fn.modal) {
             document.getElementById('clicOnLoad').click();
           } else if (intentos > 0) {
             setTimeout(function () { abrirComunicado(intentos - 1); }, 200);
           }
-        })(50);*/
+        })(300);
 
       });
 
