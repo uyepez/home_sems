@@ -716,6 +716,14 @@
     .br-ep__btn{ order:2; }
 }
 @media (max-width: 767px){
+    /* Hero móvil (BR_Hero_Voces_MB.webp, 1530 x 2720): zona clicable sobre "Escucha el episodio" */
+    .br-hero__cta{
+        left: 42%;
+        top: 24%;
+        width: 53%;
+        height: 6.6%;
+    }
+
     /* CTA: se apila en móvil para que el texto siga legible */
     .br-story{ margin-top: 24px; }
     .br-story__stage{ aspect-ratio: auto; width: 92vw; padding-bottom: 32vw; }
