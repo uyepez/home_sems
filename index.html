@@ -1501,9 +1501,11 @@
 
 
 
-<a href="JavaScript:void(0)" id="clicOnLoad" class="open-modal" data-img="assets/carousel/WhatsApp Image 2026-12-08 at 16.03.24.jpeg"></a>
     
         
+<!-- COMUNICADO EMERGENTE (desactivado). Para reactivarlo, descomentar este enlace y la función abrirComunicado al final del archivo.
+<a href="JavaScript:void(0)" id="clicOnLoad" class="open-modal" data-img="assets/carousel/WhatsApp Image 2026-12-08 at 16.03.24.jpeg"></a>
+-->
     </main>
 
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
@@ -1669,9 +1671,10 @@
         });
 
 
-         //Comunicado emergente al abrir la página.
+         //Comunicado emergente al abrir la página (desactivado).
          // gobmx.js carga Bootstrap hasta el evento "load" (que espera iframes como YouTube),
          // por eso se espera hasta 60 s en lugar de rendirse a los 10 s.
+        /*
         (function abrirComunicado(intentos) {
           if (jQuery.fn.modal) {
             document.getElementById('clicOnLoad').click();
@@ -1679,6 +1682,7 @@
             setTimeout(function () { abrirComunicado(intentos - 1); }, 200);
           }
         })(300);
+        */
 
       });
 

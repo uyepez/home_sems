@@ -180,7 +180,8 @@
                             <iframe title="Convocatoria Atenco y la Montaña (PDF)" data-src="/assets/bachiller/atenco/Conv_Atenco_feb.pdf#view=FitH"></iframe>
                         </div>
                         <div class="modal-footer">
-                            <a class="btn botonB1" href="/assets/bachiller/atenco/Conv_Atenco_feb.pdf" target="_blank" rel="noopener">
+                            <a class="btn botonB1" href="/assets/bachiller/atenco/Conv_Atenco_feb
+                            .pdf" target="_blank" rel="noopener">
                                 Abrir en otra ventana <span class="glyphicon glyphicon-new-window" style="margin-left: 6px;"></span>
                             </a>
                         </div>
@@ -457,7 +458,7 @@
                 </div>
             </div>
 
-            <!--COMUNICADO EMERGENTE AL ABRIR LA PÁGINA-->
+            <!--COMUNICADO EMERGENTE AL ABRIR LA PÁGINA (desactivado). Para reactivarlo, descomentar este bloque y su función al final del archivo.
             <div class="modal fade" id="comunicadoEmergente" tabindex="-1" role="dialog" aria-label="Comunicado">
                 <div class="modal-dialog modal-lg" role="document">
                     <div class="modal-content" style="position: relative;">
@@ -471,6 +472,7 @@
                     </div>
                 </div>
             </div>
+            -->
 
         </main>
         <script src="https://framework-gb.cdn.gob.mx/gobmx.js"></script>
@@ -513,7 +515,8 @@
                 });
             })();
 
-            // Comunicado emergente: se abre al cargar la página (sin depender de Bootstrap)
+            // Comunicado emergente (desactivado): se abre al cargar la página (sin depender de Bootstrap)
+            /*
             (function () {
                 var modal = document.getElementById('comunicadoEmergente');
                 if (!modal) return;
@@ -544,6 +547,7 @@
                 });
                 abrir();
             })();
+            */
         </script>
     </body>
 </html>
