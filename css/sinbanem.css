@@ -2359,6 +2359,44 @@ font-family: Noto Sans;
   }
 }
 
+/* Detalle de sesión en tableta y celular: las tarjetas van apiladas y el video ocupa
+   todo el ancho, así que su alto sigue la proporción 16:9 */
+@media (max-width: 991.98px) {
+  .card-order-video .media-sesion {
+    flex: none;
+    aspect-ratio: 16 / 9;
+  }
+}
+
+/* Detalle de sesión: en escritorio, video y descripción miden lo mismo en
+   todas las sesiones. Si el texto no cabe, se desplaza solo la descripción;
+   título, fecha y modalidad quedan siempre visibles. */
+@media (min-width: 992px) {
+  .card-order-video .card-top-sesion,
+  .card-order-desc .card-top-sesion {
+    height: 420px;
+  }
+
+  .card-top-descripcion {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .card-top-descripcion > * {
+    flex-shrink: 0;
+  }
+
+  .card-top-descripcion #descripcion {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    padding-right: 12px;
+    margin-bottom: 14px;
+    scrollbar-width: thin;
+    scrollbar-color: #b89b5e #f3ece0;
+  }
+}
+
 /* ===================================================
    PORTADA SINBANEM (sinbanem_modificado.html)
 =================================================== */
