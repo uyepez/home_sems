@@ -351,6 +351,13 @@
     text-align: center;
 }
 
+/* Logo BACHILLER del encabezado de cada sección (el PNG original mide 3606px de ancho) */
+.degradado-top img[src*="LOGO_BACHILLER"] {
+    width: 90%;
+    max-width: 600px;
+    height: auto;
+}
+
 .card-aula-abierta {
     background-color: #ffffff;
     border-radius: 25px;
