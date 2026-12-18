@@ -59,6 +59,16 @@
         color: #691C32;
         border-color: #691C32;
       }
+      /* Tarjetas en tableta y móvil: centradas y con espacio entre ellas.
+         Entre 769 y 991 px las columnas ocupan todo el ancho y la tarjeta (ancho fijo) quedaba a la izquierda. */
+      @media (max-width: 991px) {
+        main.page .tarjeta_mc,
+        main.page .tarjeta_mc2,
+        main.page .tarjeta_doc_mc {
+          max-width: 100%;
+          margin: 0 auto 20px;
+        }
+      }
       @media (max-width: 768px) {
         .titulo-botones-mc,
         .ediciones-mc {
@@ -359,7 +369,7 @@
         </div>
 
 <!-- Programas modulares -->
- <div class="container">
+ <div class="container" id="programas-modulares">
             <h2>Programas Modulares</h2><br/>
             <div class="row">
                 <div class="col-md-1"></div>
@@ -374,30 +384,8 @@
             </div><br/>
             <div class="row">
                 <div class="col-md-1"></div>
-                <div class="col-md-10">
-                    
-                    <div class="col-md-4"><!--href="https://youtu.be/e7gXUTbGZI4" target="_blank"-->
-                        <a class="tarjeta_mc2" href="assets/modeloeducativo2025/20260825_Programa_Modular_ Comunicación_y_Cultura_I.pdf" target="_blank" >
-                            <img class="icon_tarjeta_mc" src="assets/modeloeducativo2025/PROGRMAAS_MODUALRES_LENGUA_COMUNICACION_Y_CULTURA.png"  />
-                            <p>Comunicación y Cultura</p>
-                        </a>
-                    </div>
-                    <div class="col-md-4"><!-- href="https://youtu.be/T6qkcORA3-w" target="_blank"-->
-                        <a class="tarjeta_mc2" href="assets/modeloeducativo2025/20260825_Programa_Modular_Ciencia_Tecnología_y_Pensamiento_Matemático_I.pdf" target="_blank">
-                            <img class="icon_tarjeta_mc" src="assets/modeloeducativo2025/PROGRMAAS_MODUALRES_CIENCIA_TECNOLOGIA_Y_PeMa.png" />
-                            <p>Ciencia, Tecnología y Pensamiento Matematico</p>
-                        </a>
-                    </div>
-
-                    <div class="col-md-4">
-                        <a class="tarjeta_mc2" href="assets/modeloeducativo2025/20260825_Programa_Modular_Filosofía_Historia_y_Sociedad_I.pdf" target="_blank">
-                            <img class="icon_tarjeta_mc" src="assets/modeloeducativo2025/PROGRMAAS_MODUALRES_FILOSOFIA_HISTORIA_SOCIEDAD.png" />
-                            <p>Filosofia, Historia y Sociedad</p>
-                        </a>
-                    </div>
-
-                    
-                </div>
+                <!-- Tarjetas: js/modeloEducativo.js + assets/modeloEducativo/2025/modeloEducativo.json -->
+                <div class="col-md-10" id="tarjetas-modulos"></div>
                 <div class="col-md-1"></div>
             </div>
         </div>
@@ -987,6 +975,7 @@
     <script src="https://framework-gb.cdn.gob.mx/gm/accesibilidad/js/gobmx-accesibilidad.min.js"></script>
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
     <script src="js/script.js"></script>
+    <script src="js/modeloEducativo.js"></script>
     <script src="https://framework-gb.cdn.gob.mx/applications/cms/modal_global_cms.js"></script>
 
 </html>
