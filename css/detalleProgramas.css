@@ -1,0 +1,118 @@
+/* detalleProgramas.html */
+.dme {
+  --dme-guinda: #611232;
+  --dme-dorado: #A57F2C;
+  padding: 50px 15px 60px;
+  background: #FFF8F8;
+  color: var(--dme-guinda);
+  text-align: left;
+}
+.dme-contenido {
+  max-width: 860px;
+  margin: 0 auto;
+}
+.dme a {
+  color: var(--dme-guinda);
+}
+.dme a:focus-visible {
+  outline: 3px solid var(--dme-dorado);
+  outline-offset: 2px;
+}
+.dme svg {
+  flex: none;
+  width: 20px;
+  height: 20px;
+}
+.dme-volver {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 24px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.dme h1 {
+  margin: 0;
+  color: var(--dme-guinda);
+  font-family: 'Patria', 'Noto Sans', Arial, sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.dme-subtitulo {
+  margin: 4px 0 40px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--dme-dorado);
+  color: #6F6F6F;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.dme-panel {
+  padding: 20px 28px 26px;
+  border-radius: 28px;
+  box-shadow: 0 3px 5px rgba(0, 0, 0, .28);
+}
+.dme-panel h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--dme-dorado);
+  color: var(--dme-guinda);
+  font-family: 'Noto Sans', Arial, sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  text-align: left;
+}
+.dme-submodulo {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--dme-guinda);
+  border-radius: 8px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color .2s, color .2s;
+}
+.dme .dme-submodulo:hover {
+  background: var(--dme-guinda);
+  color: #fff;
+  text-decoration: none;
+}
+
+.dme-submodulo {
+  gap: 26px;
+  margin: 0 16px;
+  padding: 6px 28px 6px 18px;
+  font-size: 15px;
+}
+.dme-submodulo + .dme-submodulo {
+  margin-top: 14px;
+}
+.dme-icono {
+  display: flex;
+  padding: 8px 6px;
+  border-radius: 4px;
+  background: #DDAFBD;
+  color: var(--dme-guinda);
+}
+.dme-nombre {
+  flex: 1;
+}
+
+@media (max-width: 767px) {
+  .dme h1 {
+    font-size: 28px;
+  }
+  .dme-panel {
+    padding: 18px 18px 22px;
+  }
+  .dme-submodulo {
+    gap: 14px;
+    margin-right: 0;
+    margin-left: 0;
+    padding: 6px 14px 6px 10px;
+  }
+}

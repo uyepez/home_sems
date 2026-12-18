@@ -1,0 +1,64 @@
+{
+  "modulos": [
+    {
+      "id": "comunicacion-y-cultura",
+      "titulo": "Comunicación y Cultura",
+      "subtitulo": "Programas modulares",
+      "icono": "assets/modeloeducativo2025/PROGRMAAS_MODUALRES_LENGUA_COMUNICACION_Y_CULTURA.png",
+      "submodulos": [
+        {
+          "titulo": "Lengua, Comunicación y Cultura I",
+          "archivo": "assets/modeloEducativo/2025/modulos/ComunicacionYCultura/MODULO I LEN COM CUL.pdf"
+        },
+        {
+          "titulo": "Lengua, Comunicación y Cultura II",
+          "archivo": "assets/modeloEducativo/2025/modulos/ComunicacionYCultura/MODULO II LEN COM CUL.pdf"
+        },
+        {
+          "titulo": "Lengua, Comunicación y Cultura III",
+          "archivo": "assets/modeloEducativo/2025/modulos/ComunicacionYCultura/MODULO III LEN COM CUL.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ciencia-tecnologia-y-pensamiento-matematico",
+      "titulo": "Ciencia, Tecnología y Pensamiento Matemático",
+      "subtitulo": "Programas modulares",
+      "icono": "assets/modeloeducativo2025/PROGRMAAS_MODUALRES_CIENCIA_TECNOLOGIA_Y_PeMa.png",
+      "submodulos": [
+        {
+          "titulo": "Materia, Pensamiento Matemático y Tecnología",
+          "archivo": "assets/modeloEducativo/2025/modulos/CienciaTecnologiaYPensamientoMatematico/MODULO I CNEyT PM.pdf"
+        },
+        {
+          "titulo": "Interacción materia-energía, Pensamiento Matemático y Tecnología",
+          "archivo": "assets/modeloEducativo/2025/modulos/CienciaTecnologiaYPensamientoMatematico/MODULO II CNEyT PM.pdf"
+        },
+        {
+          "titulo": "Ecosistemas, Pensamiento Matemático y Tecnología",
+          "archivo": "assets/modeloEducativo/2025/modulos/CienciaTecnologiaYPensamientoMatematico/MODULO III CNEyT PM.pdf"
+        }
+      ]
+    },
+    {
+      "id": "filosofia-historia-y-sociedad",
+      "titulo": "Filosofía, Historia y Sociedad",
+      "subtitulo": "Programas modulares",
+      "icono": "assets/modeloeducativo2025/PROGRMAAS_MODUALRES_FILOSOFIA_HISTORIA_SOCIEDAD.png",
+      "submodulos": [
+        {
+          "titulo": "Sociedad y Cultura I",
+          "archivo": "assets/modeloEducativo/2025/modulos/FilosofiaHistoriaSociedad/MODULO I FILOSOFIA Y SOCIEDAD_F.pdf"
+        },
+        {
+          "titulo": "Sociedad y Cultura II",
+          "archivo": "assets/modeloEducativo/2025/modulos/FilosofiaHistoriaSociedad/MODULO II FILOSOFIA Y SOCIEDAD_F.pdf"
+        },
+        {
+          "titulo": "Sociedad y Cultura III",
+          "archivo": "assets/modeloEducativo/2025/modulos/FilosofiaHistoriaSociedad/MODULO III FILOSOFIA Y SOCIEDAD_F.pdf"
+        }
+      ]
+    }
+  ]
+}

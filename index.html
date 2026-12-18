@@ -1503,9 +1503,8 @@
 
     
         
-<!-- COMUNICADO EMERGENTE (desactivado). Para reactivarlo, descomentar este enlace y la función abrirComunicado al final del archivo.
-<a href="JavaScript:void(0)" id="clicOnLoad" class="open-modal" data-img="assets/carousel/WhatsApp Image 2026-12-08 at 16.03.24.jpeg"></a>
--->
+<!-- COMUNICADO EMERGENTE: Oficio SEP. Se abre automáticamente al cargar la página (ver abrirComunicado al final del archivo). -->
+<a href="JavaScript:void(0)" id="clicOnLoad" class="open-modal" data-img="assets/home_index/Oficio_SEP_SEMS_U006_actualizado%20rev%203.pdf"></a>
     </main>
 
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
@@ -1632,6 +1631,57 @@
 
   topBoletines();
 
+  // En celulares el navegador no muestra un PDF dentro de un iframe (Android pide abrirlo
+  // e iPhone solo enseña la primera página), así que ahí se dibuja cada página con PDF.js.
+  var PDFJS_URL = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js';
+  var PDFJS_WORKER = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+  var pdfjsCargando = null;
+
+  function esMovil() {
+    return /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent) || window.innerWidth < 768;
+  }
+
+  function cargarPdfJs() {
+    if (!pdfjsCargando) {
+      pdfjsCargando = $.ajax({ url: PDFJS_URL, dataType: 'script', cache: true }).then(function () {
+        window.pdfjsLib.GlobalWorkerOptions.workerSrc = PDFJS_WORKER;
+        return window.pdfjsLib;
+      });
+    }
+    return pdfjsCargando;
+  }
+
+  function dibujarPdf(contenedor) {
+    var src = contenedor.getAttribute('data-pdf');
+    cargarPdfJs().then(function (pdfjsLib) {
+      return pdfjsLib.getDocument(src).promise;
+    }).then(function (pdf) {
+      contenedor.innerHTML = '';
+      var ancho = contenedor.clientWidth || (window.innerWidth - 20);
+      // resolución extra para que el texto siga nítido al hacer zoom con los dedos
+      var ratio = Math.max(window.devicePixelRatio || 1, 2) * 1.5;
+      var cadena = Promise.resolve();
+      for (var n = 1; n <= pdf.numPages; n++) {
+        (function (num) {
+          cadena = cadena.then(function () { return pdf.getPage(num); }).then(function (page) {
+            var base = page.getViewport({ scale: 1 });
+            var viewport = page.getViewport({ scale: (ancho / base.width) * ratio });
+            var canvas = document.createElement('canvas');
+            canvas.width = viewport.width;
+            canvas.height = viewport.height;
+            canvas.style.cssText = 'width:100%; display:block; margin-bottom:6px;';
+            contenedor.appendChild(canvas);
+            return page.render({ canvasContext: canvas.getContext('2d'), viewport: viewport }).promise;
+          });
+        })(n);
+      }
+      return cadena;
+    }).catch(function () {
+      contenedor.innerHTML = '<p style="padding:20px;">No se pudo mostrar el documento. ' +
+        '<a href="' + src + '" target="_blank">Ver PDF</a></p>';
+    });
+  }
+
       $(document).ready(function () {
 
        // delegado: tambien funciona con los banners modal que pinta sems-hero.js despues de cargar la pagina
@@ -1647,7 +1697,12 @@
 
     html += '<div class="item' + (index === 0 ? ' active' : '') + '">';
 
-    if (isPdf) {
+    if (isPdf && esMovil()) {
+      html +=
+        '<div class="pdf-canvas" data-pdf="' + src + '" ' +
+        'style="max-height:80vh; overflow-y:auto; -webkit-overflow-scrolling:touch; background:#fff;">' +
+        '<p style="padding:20px; text-align:center;">Cargando documento…</p></div>';
+    } else if (isPdf) {
       html +=
         '<iframe src="' + src + '" ' +
         'style="width:100%; height:80vh; border:none;" ' +
@@ -1660,8 +1715,10 @@
   });
 
   $('#modalCarousel .carousel-inner').html(html);
+  $('#modalCarousel .carousel-control').toggle(imgs.length > 1);
   $('#bannerModal').modal('show');
   $('#modalCarousel').carousel(0);
+  $('#modalCarousel .pdf-canvas').each(function () { dibujarPdf(this); });
 });
       
         document.addEventListener('keydown', function (e) {
@@ -1671,10 +1728,9 @@
         });
 
 
-         //Comunicado emergente al abrir la página (desactivado).
+         //Comunicado emergente al abrir la página (Oficio SEP).
          // gobmx.js carga Bootstrap hasta el evento "load" (que espera iframes como YouTube),
          // por eso se espera hasta 60 s en lugar de rendirse a los 10 s.
-        /*
         (function abrirComunicado(intentos) {
           if (jQuery.fn.modal) {
             document.getElementById('clicOnLoad').click();
@@ -1682,7 +1738,6 @@
             setTimeout(function () { abrirComunicado(intentos - 1); }, 200);
           }
         })(300);
-        */
 
       });
 
