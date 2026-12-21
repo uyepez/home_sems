@@ -59,6 +59,25 @@
         color: #691C32;
         border-color: #691C32;
       }
+      /* Programas Modulares y Catálogo de Optativas */
+      #programas-modulares .tarjeta_mc2,
+      #catalogo-optativas .tarjeta_mc2 {
+        border-top-width: 8px;
+      }
+      #catalogo-optativas .tarjeta_mc2 {
+        margin: 0 auto 20px;
+        padding-top: 10px;
+        padding-bottom: 36px; /* deja libre la flecha */
+      }
+      #catalogo-optativas .flecha_mc {
+        bottom: 12px;
+      }
+      /* El PNG trae margen blanco propio: se muestra cuadrado y se compensa ese margen */
+      #catalogo-optativas .icon_tarjeta_mc {
+        width: 87px;
+        height: 87px;
+        margin: -12px 0 0;
+      }
       /* Tarjetas en tableta y móvil: centradas y con espacio entre ellas.
          Entre 769 y 991 px las columnas ocupan todo el ancho y la tarjeta (ancho fijo) quedaba a la izquierda. */
       @media (max-width: 991px) {
@@ -388,6 +407,17 @@
                 <div class="col-md-10" id="tarjetas-modulos"></div>
                 <div class="col-md-1"></div>
             </div>
+        </div>
+<br>
+<!-- Catálogo Nacional de Asignaturas Optativas -->
+        <div class="container" id="catalogo-optativas">
+            <h2>Catálogo Nacional de Asignaturas Optativas</h2><br/>
+            <a class="tarjeta_mc2" href="catalogoOptativas.html">
+                <br>
+                <img class="icon_tarjeta_mc" src="assets/modeloeducativo2025/ICONO_OPTATIVAS.png" alt="" />
+                <p>Catálogo Nacional de Asignaturas Optativas</p>
+                <img class="flecha_mc" src="assets/modeloeducativo2025/82.png" alt="" />
+            </a>
         </div>
 <br>
 <!-- -------------------------------------------------------------- -->

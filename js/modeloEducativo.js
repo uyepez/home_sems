@@ -32,14 +32,15 @@
         <a class="tarjeta_mc2" href="${PAGINA_DETALLE}#${escapar(modulo.id)}">
           <img class="icon_tarjeta_mc" src="${ruta(modulo.icono)}" alt="" />
           <p>${escapar(modulo.titulo)}</p>
+          <img class="flecha_mc" src="assets/modeloeducativo2025/82.png" alt="" />
         </a>
       </div>`
       )
       .join("");
 
-    // Al volver del detalle (#programas-modulares) las tarjetas recién pintadas mueven el ancla
-    if (location.hash === "#programas-modulares") {
-      const destino = document.getElementById("programas-modulares");
+    // Al volver de una página de detalle, las tarjetas recién pintadas mueven el ancla
+    if (["#programas-modulares", "#catalogo-optativas"].includes(location.hash)) {
+      const destino = document.getElementById(location.hash.slice(1));
       destino.style.scrollMarginTop = "150px"; // alto del menú fijo
       destino.scrollIntoView();
     }
