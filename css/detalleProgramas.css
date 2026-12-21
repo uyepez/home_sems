@@ -102,6 +102,157 @@
   flex: 1;
 }
 
+/* catalogoOptativas.html */
+.dme-optativas .dme-contenido {
+  max-width: 930px;
+}
+.dme-optativas .dme-volver {
+  margin-bottom: 36px;
+}
+.dme-optativas h1 {
+  margin-bottom: 70px;
+  padding-bottom: 2px;
+  border-bottom: 1px solid var(--dme-dorado);
+  font-family: 'Noto Sans', Arial, sans-serif;
+  font-size: 38px;
+}
+.dme-catalogo {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 60px;
+  padding: 10px 50px 18px;
+}
+.dme-portada {
+  width: 170px;
+  height: auto;
+  border-radius: 12px;
+}
+.dme-boton,
+.dme-material {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--dme-guinda);
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color .2s, color .2s;
+}
+.dme .dme-boton:hover,
+.dme .dme-material:hover {
+  background: var(--dme-guinda);
+  color: #fff;
+  text-decoration: none;
+}
+.dme-boton {
+  gap: 24px;
+  width: 451px;
+  min-height: 55px;
+  padding: 7px 34px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+.dme .dme-boton svg {
+  width: 38px;
+  height: 38px;
+}
+.dme-asignaturas {
+  margin-top: 18px;
+  padding: 24px 24px 66px 33px;
+}
+.dme-asignaturas h2 {
+  gap: 12px;
+  margin-bottom: 12px;
+  padding: 0 16px 8px;
+}
+.dme .dme-asignaturas h2 svg {
+  width: 24px;
+  height: 24px;
+}
+.dme-asignaturas > p {
+  margin: 0 20px 20px;
+  color: #595959;
+  font-size: 16px;
+  font-weight: 600;
+}
+.dme-area {
+  margin: 0 17px;
+}
+.dme-area + .dme-area {
+  margin-top: 20px;
+}
+.dme-area summary {
+  display: block; /* sin triángulo del navegador */
+  width: 389px;
+  max-width: 100%;
+  padding: 5px 12px;
+  border-radius: 16px;
+  background: var(--dme-guinda);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 21px;
+  cursor: pointer;
+}
+.dme-area summary::-webkit-details-marker {
+  display: none;
+}
+.dme-area summary:focus-visible {
+  outline: 3px solid var(--dme-dorado);
+  outline-offset: 2px;
+}
+.dme-area h3 {
+  margin: 28px 4px 12px;
+  color: #000;
+  font-family: 'Noto Sans', Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+}
+.dme-material {
+  justify-content: space-between;
+  gap: 14px;
+  width: 332px;
+  max-width: 100%;
+  min-height: 62px;
+  padding: 8px 30px;
+  border-radius: 6px;
+}
+.dme-material + .dme-material {
+  margin-top: 12px;
+}
+.dme .dme-material svg {
+  width: 28px;
+  height: 28px;
+}
+
+@media (max-width: 767px) {
+  .dme-optativas h1 {
+    margin-bottom: 30px;
+  }
+  .dme-catalogo {
+    flex-direction: column;
+    gap: 24px;
+    padding: 18px 18px 26px;
+  }
+  .dme-boton {
+    gap: 14px;
+    width: 100%;
+    padding: 8px 16px;
+  }
+  .dme-asignaturas {
+    padding: 22px 18px 36px;
+  }
+  .dme-asignaturas h2 {
+    padding-right: 0;
+    padding-left: 0;
+  }
+  .dme-asignaturas > p,
+  .dme-area {
+    margin-right: 0;
+    margin-left: 0;
+  }
+}
+
 @media (max-width: 767px) {
   .dme h1 {
     font-size: 28px;
