@@ -1,0 +1,181 @@
+/* Revista Bachiller: estilos compartidos por todas las secciones.
+   --u equivale a 1 punto del PDF (página de 794 pt de ancho). */
+@font-face{font-family:"Noto Sans";font-weight:400;font-display:swap;src:url(../fonts/noto-sans-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F,U+1EF2-1EFF}
+@font-face{font-family:"Noto Sans";font-weight:400;font-display:swap;src:url(../fonts/noto-sans-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:"Noto Sans";font-weight:400;font-style:italic;font-display:swap;src:url(../fonts/noto-sans-latin-ext-400-italic.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F,U+1EF2-1EFF}
+@font-face{font-family:"Noto Sans";font-weight:400;font-style:italic;font-display:swap;src:url(../fonts/noto-sans-latin-400-italic.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:"Noto Sans";font-weight:700;font-display:swap;src:url(../fonts/noto-sans-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F,U+1EF2-1EFF}
+@font-face{font-family:"Noto Sans";font-weight:700;font-display:swap;src:url(../fonts/noto-sans-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:"Noto Sans";font-weight:800;font-display:swap;src:url(../fonts/noto-sans-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Noto Sans";font-weight:900;font-display:swap;src:url(../fonts/noto-sans-latin-900-normal.woff2) format("woff2")}
+/* Patria: estos archivos sólo contienen las letras usadas en el PDF.
+   Si tienes la tipografía completa, reemplázalos aquí. */
+@font-face{font-family:Patria;font-weight:700;font-display:swap;src:local("Patria Bold"),url(../fonts/patria-bold-subset.woff2) format("woff2")}
+@font-face{font-family:Patria;font-weight:400;font-display:swap;src:local("Patria Regular"),url(../fonts/patria-regular-subset.woff2) format("woff2")}
+@font-face{font-family:Patria;font-weight:300;font-display:swap;src:local("Patria Light"),url(../fonts/patria-light-subset.woff2) format("woff2")}
+
+:root{--u:calc(min(100vw,1270px)/794);--texto:#1d1d1b;--guinda:#a02142;--vino:#621333;--linea:#9d9d9c}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0 auto;max-width:1270px;background:#fff;color:var(--texto);font:400 15.5px/1.5 "Noto Sans",system-ui,sans-serif;border-bottom:calc(var(--u)*22) solid var(--vino)}
+img,video{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid #005fab;outline-offset:2px}
+.saltar{position:absolute;left:-999px;z-index:9;background:#fff;padding:.5em 1em}
+.saltar:focus{left:8px;top:8px}
+.oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+/* Barra superior */
+.barra{position:relative;z-index:5;display:flex;align-items:center;height:54px;padding:0 26px 0 14px;font-weight:700;font-size:14px}
+.logo img{width:264px}
+.nav{display:flex;flex:1;justify-content:center;white-space:nowrap}
+.nav>*{padding:4px 18px;border-left:1px solid var(--linea);text-decoration:none;line-height:22px}
+.nav>:first-child{border:0}
+.nav a:hover,.nav button:hover{color:var(--guinda)}
+.nav button{font-weight:700;padding:0;line-height:22px}
+.desplegable{position:relative}
+.desplegable ul{position:absolute;top:38px;left:0;background:#fff;border:1px solid #ddd;padding:8px 0;min-width:230px}
+.desplegable li a{display:block;padding:7px 18px;text-decoration:none}
+.desplegable li a:hover,.desplegable [aria-current]{background:#f2f2f2}
+.buscar{flex:none;width:78px;height:34px;border:1px solid #e3e3e3;border-radius:17px;display:grid;place-items:center;margin-right:24px}
+.buscar img{width:36px}
+.hamburguesa{flex:none;width:64px;height:44px;padding:8px 0 8px 20px;border-left:1px solid var(--linea);display:flex;flex-direction:column;justify-content:space-between}
+.hamburguesa span{height:3px;border-radius:2px;background:var(--texto)}
+.menu{position:absolute;top:54px;right:0;width:min(440px,100vw);max-height:calc(100vh - 54px);overflow:auto;background:#fff;border:1px solid #ddd;padding:22px;font-weight:400;font-size:15px}
+.menu label{display:block;font-weight:700;margin-bottom:6px}
+.menu input{width:100%;font:inherit;padding:9px 11px;border:1px solid var(--linea)}
+.menu .enlaces{display:none;margin-top:16px}
+.menu .indice>li{margin-top:18px}
+.menu li a{display:block;padding:5px 0;text-decoration:none}
+.menu li a:hover{text-decoration:underline}
+.menu [aria-current]{color:var(--guinda);font-weight:700}
+
+/* Cintillo de sección */
+.cintillo{background:var(--fondo);color:var(--tinta);height:calc(var(--u)*128);display:grid;place-items:center}
+.cintillo p{margin:0;display:flex;align-items:center;gap:calc(var(--u)*18)}
+.cintillo .nombre{position:relative;font-size:calc(var(--u)*var(--t));font-weight:800;line-height:1;white-space:nowrap}
+.cintillo .editorial{font-weight:900;transform:scaleX(.88)}
+.cintillo .sub{position:absolute;right:0;bottom:-.72em;font-size:.375em;font-weight:400;color:var(--texto)}
+.cintillo img{width:calc(var(--u)*var(--w));flex:none}
+
+/* Tres columnas */
+.rejilla{display:grid;grid-template-columns:calc(var(--u)*194) calc(var(--u)*404) 1fr;margin-top:calc(var(--u)*17);align-items:start}
+main{min-width:0}
+article{border:solid var(--linea);border-width:0 1px;padding:0 calc(var(--u)*14) calc(var(--u)*26)}
+.galeria{padding:calc(var(--u)*20) calc(var(--u)*14) 0}
+figure{margin:0 0 26px}
+figure img{width:100%}
+.principal{margin-bottom:calc(var(--u)*18)}
+h1{font:700 calc(var(--u)*24)/1.2 Patria,"Noto Sans",serif;margin:0 0 .6em;text-wrap:balance}
+.autor{color:var(--guinda);font-weight:900;font-size:16px;margin:0 0 18px}
+.autor+.meta{margin-top:-14px}
+.meta{font-size:13px;margin:0 0 18px}
+.meta strong{font-weight:800}
+.entrada{color:#706f6f;font-size:18px;line-height:1.4;text-align:justify;margin:0 0 26px}
+article p,article h2{margin-top:0}
+article p{margin-bottom:1.35em;text-align:justify;hyphens:auto;overflow-wrap:break-word}
+article h2{font-size:1em;font-weight:700;margin:2em 0 1.2em}
+article h3{font-size:1em;font-weight:700;text-align:center;margin:2em 0 1.2em}
+article .autor,article .meta,article .verso,article .centro{text-align:left;hyphens:manual}
+article .centro{text-align:center}
+article .derecha{text-align:right}
+article .sangria{margin-left:calc(var(--u)*36)}
+article ul{margin:0 0 1.35em 1.2em;list-style:disc}
+.rojo{color:var(--guinda)}
+.sc{font-variant-caps:small-caps}
+.patria{font-family:Patria,serif}
+.contacto{color:#e00000}
+.bio{background:#ededed;padding:14px;margin:2.2em -8px 1.6em;font-size:14.5px}
+.bio p:last-child{margin:0}
+.portada{max-width:340px;margin:0 auto 60px}
+.historieta{display:grid;grid-template-columns:1fr 1fr;gap:34px 26px}
+.historieta figure{margin:0}
+.video{width:100%;aspect-ratio:2/1;object-fit:cover;background:#000;box-shadow:-18px 22px 34px -8px #0006}
+
+/* Columna izquierda */
+.izquierda{padding:calc(var(--u)*21) calc(var(--u)*18) 0 calc(var(--u)*27);font-size:15.5px;line-height:1.25}
+.previos li{margin-bottom:1.2em}
+.previos li>*{display:block}
+.previos b{font-family:Patria,serif;font-weight:700}
+.previos i{font-family:Patria,serif;font-weight:300;font-style:normal}
+.previos em{font-family:Patria,serif;font-weight:700;font-style:normal;color:#e6007e}
+.tenue{color:#dadada}
+
+/* Columna derecha */
+.lateral{padding:0 calc(var(--u)*17) 0 calc(var(--u)*9);font-size:20px;line-height:1.2}
+.lateral p{margin:0;padding-right:1.8em}
+.lateral .descripcion{padding-bottom:calc(var(--u)*20);border-bottom:1px solid var(--linea)}
+.lateral .areas{font-weight:700;color:#1e1e1c;padding:calc(var(--u)*26) 0;border-bottom:1px solid var(--linea)}
+.g1{color:#70706f}.g2{color:#9a9a9a}.g3{color:#c5c4c3}
+.redes{display:flex;justify-content:space-between;padding:calc(var(--u)*16) 8px}
+.redes a{display:grid;place-items:center;width:32px;height:32px}
+.redes img{width:auto;height:auto;max-width:25px;max-height:24px}
+
+/* Pie */
+.pie{margin:calc(var(--u)*42) calc(var(--u)*21) 0;text-align:center}
+.accesos,.numeros,.boletin,.legales{border-top:1px solid var(--texto)}
+.accesos{display:flex;justify-content:space-between;padding:calc(var(--u)*14) calc(var(--u)*30)}
+.accesos img{height:calc(var(--u)*128);width:auto}
+.accesos a{transition:transform .15s}
+.accesos a:hover{transform:scale(1.04)}
+.numeros{display:grid;grid-template-columns:calc(var(--u)*186) 1fr;align-items:center;padding:calc(var(--u)*20) 0;scroll-margin-top:20px}
+.numeros h2{font-size:calc(var(--u)*21);line-height:1.15;text-align:left;margin:0 0 0 calc(var(--u)*30);max-width:6em}
+.carrusel{display:flex;align-items:center;background:#f1f1f1;border:1px solid #e6e6e6;border-radius:calc(var(--u)*20);padding:calc(var(--u)*13) 12px}
+.carrusel button{font-size:36px;font-weight:700;color:#858585;padding:8px 14px}
+.carrusel ul{flex:1;display:flex;justify-content:space-around;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.carrusel li{flex:none;width:calc(var(--u)*97);scroll-snap-align:start}
+.boletin{padding:calc(var(--u)*28) 0 calc(var(--u)*30)}
+.boletin h2{font:400 calc(var(--u)*32)/1 Patria,serif;max-width:13em;margin:0 auto .5em}
+.boletin>p{font-size:20px;line-height:1.2;max-width:24em;margin:0 auto calc(var(--u)*40)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--u)*40) calc(var(--u)*50);padding:0 calc(var(--u)*68)}
+form input:not([type=checkbox]){min-width:0;font:inherit;font-size:17px;padding:10px 16px;border:1px solid var(--linea);border-radius:0}
+form label{grid-column:1/-1;color:#706f6f;font-size:17px;display:flex;gap:16px;align-items:center;justify-content:center}
+form input[type=checkbox]{width:30px;height:30px;margin:0;accent-color:var(--guinda)}
+form button{grid-column:1/-1;justify-self:center;font-weight:700;font-size:18px;background:#f2f2f2;border:1px solid var(--texto);border-radius:4px;padding:18px 32px}
+form button:hover{background:#e4e4e4}
+form .aviso{grid-column:1/-1;margin:0}
+form .aviso:empty{display:none}
+.legales{border-bottom:1px solid var(--texto);padding:10px 0;display:flex;justify-content:center;font-size:19px}
+.legales>*{padding:6px 22px;text-decoration:none;border-left:1px solid var(--texto)}
+.legales>:first-child{border:0}
+.legales a:hover{text-decoration:underline}
+.privacidad{color:#8c8c8c;font-size:15.5px;line-height:1.25;padding:calc(var(--u)*20) calc(var(--u)*24)}
+.privacidad h2{font-size:1em;margin:0 0 .2em}
+.privacidad p{margin:0}
+.gobierno{width:calc(var(--u)*584);margin:calc(var(--u)*30) auto calc(var(--u)*24)}
+
+@media(max-width:1180px){.nav>*{padding:4px 10px}.logo img{width:210px}.barra{font-size:12.5px}.buscar{margin-right:12px}}
+@media(max-width:960px){
+  .nav{display:none}.logo{flex:1}.menu .enlaces{display:block}
+  .rejilla{grid-template-columns:1fr 250px;padding-left:16px}
+  .izquierda{grid-column:1/-1;order:3;padding:30px 8px 0}
+  article{border-left:0;padding-left:0;padding-right:20px}.galeria{padding-left:0;padding-right:20px}
+  .lateral{padding:0 18px}
+  h1{font-size:32px}
+  .boletin h2{font-size:34px}.legales{font-size:16px}
+}
+@media(max-width:680px){
+  body{font-size:16.5px}
+  .barra{padding:0 14px 0 8px}.logo img{width:180px}.buscar{width:56px}
+  .cintillo{height:calc(var(--u)*170)}
+  .rejilla{display:flex;flex-direction:column;align-items:stretch;padding:0 18px}
+  article,.galeria{border:0;padding:0}
+  article p,.entrada{text-align:left}
+  h1{font-size:29px}
+  .lateral{padding:26px 0 0;margin-top:26px;border-top:1px solid var(--linea)}
+  .redes{max-width:300px}
+  .bio{margin-inline:0}
+  .historieta{grid-template-columns:1fr}
+  .accesos{padding:18px 0}.accesos a{width:31%}.accesos img{width:100%;height:auto}
+  .numeros{display:block}.numeros h2{font-size:22px;margin:0 0 12px;max-width:none}
+  .carrusel ul{justify-content:flex-start}.carrusel li{width:110px}.carrusel button{padding:8px 6px}
+  .boletin h2{font-size:26px}.boletin>p{font-size:17px}
+  form{grid-template-columns:1fr;gap:18px;padding:0}
+  .legales{flex-wrap:wrap}.legales>*{border:0;padding:6px 12px}
+  .privacidad{padding:20px 0;font-size:13.5px}.gobierno{width:100%}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{.barra,.lateral,.izquierda,.pie{display:none}.rejilla{display:block}article{border:0}}
