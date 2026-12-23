@@ -208,6 +208,11 @@
   font-size: 16px;
   font-weight: 700;
 }
+.dme-materiales {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+}
 .dme-material {
   justify-content: space-between;
   gap: 14px;
@@ -216,9 +221,6 @@
   min-height: 62px;
   padding: 8px 30px;
   border-radius: 6px;
-}
-.dme-material + .dme-material {
-  margin-top: 12px;
 }
 .dme .dme-material svg {
   width: 28px;
@@ -245,6 +247,9 @@
   .dme-asignaturas h2 {
     padding-right: 0;
     padding-left: 0;
+  }
+  .dme-materiales {
+    flex-direction: column;
   }
   .dme-asignaturas > p,
   .dme-area {
